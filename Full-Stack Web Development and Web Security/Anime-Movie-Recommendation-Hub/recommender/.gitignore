@@ -1,0 +1,4 @@
+venv/
+model.joblib
+rating.csv
+__pycache__/
